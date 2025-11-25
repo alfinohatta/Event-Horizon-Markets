@@ -3,46 +3,48 @@ import { AreaChart, ShieldCheck, Cpu, Library } from "lucide-react";
 
 const services = [
   {
-    icon: <AreaChart className="h-8 w-8 text-primary drop-shadow-lg" />,
+    icon: <AreaChart className="h-8 w-8 text-primary drop-shadow-[0_2px_4px_rgba(var(--primary-rgb),0.4)]" />,
     title: "Real-Time Price Discovery",
-    description: "Our core offering. Engage with a live central limit order book where contract prices, from $0.01 to $0.99, represent real-time probabilistic forecasts."
+    description: "Engage with a live central limit order book where contract prices, from $0.01 to $0.99, represent real-time, capital-weighted probabilistic forecasts on event outcomes."
   },
   {
-    icon: <Library className="h-8 w-8 text-primary drop-shadow-lg" />,
-    title: "Data & API Access",
-    description: "Go beyond the platform. Access deep historical market data and real-time price feeds via our low-latency WebSocket and REST APIs to build powerful models."
+    icon: <Library className="h-8 w-8 text-primary drop-shadow-[0_2px_4px_rgba(var(--primary-rgb),0.4)]" />,
+    title: "Institutional Data & API Access",
+    description: "Go beyond the terminal. Access deep historical market data and real-time price feeds via our low-latency WebSocket and REST APIs to build powerful models and execute automated strategies."
   },
   {
-    icon: <ShieldCheck className="h-8 w-8 text-primary drop-shadow-lg" />,
-    title: "CFTC Regulated",
-    description: "Trade with institutional-grade confidence. As a Designated Contract Market (DCM) regulated by the CFTC, we ensure market integrity, fund safety, and fair access for all."
+    icon: <ShieldCheck className="h-8 w-8 text-primary drop-shadow-[0_2px_4px_rgba(var(--primary-rgb),0.4)]" />,
+    title: "CFTC Regulated & Secure",
+    description: "Trade with institutional-grade confidence. As a Designated Contract Market (DCM) overseen by the CFTC, we ensure market integrity, full fund segregation, and fair access for all."
   },
   {
-    icon: <Cpu className="h-8 w-8 text-primary drop-shadow-lg" />,
+    icon: <Cpu className="h-8 w-8 text-primary drop-shadow-[0_2px_4px_rgba(var(--primary-rgb),0.4)]" />,
     title: "High-Performance Engine",
-    description: "Experience near-instant trade execution. Our matching engine is built for speed and reliability, capable of handling institutional volume with minimal latency."
+    description: "Experience near-instant trade execution and confirmation. Our matching engine is built for speed, throughput, and reliability, capable of handling institutional volume with minimal latency."
   }
 ];
 
 export default function Services() {
   return (
-    <section id="services" className="w-full py-12 md:py-24 lg:py-32 bg-secondary">
+    <section id="services" className="w-full py-20 md:py-28 lg:py-36 bg-secondary/70">
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
-          <div className="inline-block rounded-lg bg-background px-3 py-1 text-sm shadow-md">Platform Pillars</div>
-          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">The Anatomy of a Modern Market</h2>
+          <div className="inline-block rounded-lg bg-background/80 px-4 py-2 text-sm shadow-[0_4px_12px_rgba(0,0,0,0.1),_inset_0_1px_1px_rgba(255,255,255,0.15)] backdrop-blur-sm">
+            Platform Pillars
+          </div>
+          <h2 className="text-4xl font-bold tracking-tighter sm:text-5xl text-shadow-[0_2px_10px_rgba(var(--primary-rgb),0.3)]">The Anatomy of a Modern Information Market</h2>
           <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-            Our platform is built on four pillars: accurate price discovery, unfettered data access, ironclad regulatory compliance, and high-performance technology. Together, they create a superior environment for forecasting.
+            Our platform is engineered on four non-negotiable pillars: hyper-accurate price discovery, unfettered data access, ironclad regulatory compliance, and extreme-performance technology. Together, they create a superior, high-integrity environment for generating and trading on actionable foresight.
           </p>
         </div>
-        <div className="mx-auto grid max-w-5xl items-stretch gap-6 py-12 lg:grid-cols-2 lg:gap-12">
+        <div className="mx-auto grid max-w-5xl items-stretch gap-8 py-12 lg:grid-cols-2 lg:gap-12 [perspective:1000px]">
           {services.map((service, index) => (
-            <Card key={index} className="shadow-lg hover:shadow-xl transition-shadow duration-300 border-t-4 border-primary/20">
-              <CardHeader className="flex flex-row items-center gap-4">
-                <div className="bg-primary/10 p-3 rounded-lg shadow-inner">{service.icon}</div>
+            <Card key={index} className="shadow-[0_8px_30px_rgba(0,0,0,0.12)] hover:shadow-[0_15px_40px_rgba(var(--primary-rgb),0.2)] transition-all duration-300 border-t-4 border-primary/40 rounded-2xl bg-card/70 backdrop-blur-md transform hover:-translate-y-2 hover:rotate-x-[-2deg] hover:rotate-y-[2deg]">
+              <CardHeader className="flex flex-row items-center gap-4 p-6">
+                <div className="bg-primary/10 p-4 rounded-lg shadow-[inset_0_2px_4px_rgba(0,0,0,0.06)]">{service.icon}</div>
                 <CardTitle>{service.title}</CardTitle>
               </CardHeader>
-              <CardContent>
+              <CardContent className="p-6 pt-0">
                 <p className="text-muted-foreground">{service.description}</p>
               </CardContent>
             </Card>
