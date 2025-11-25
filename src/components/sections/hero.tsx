@@ -9,10 +9,10 @@ export default function Hero() {
       <div className="absolute inset-0 bg-black/60" />
       <div className="relative z-10 container flex flex-col items-center gap-6">
         <h1 className="text-4xl font-headline font-bold md:text-6xl lg:text-7xl">
-          Trade the Future
+          The Wisdom of the Crowd, Quantified
         </h1>
         <p className="max-w-3xl text-lg text-white/80 md:text-xl">
-          Event Horizon Markets is a regulated exchange where you can trade on the outcomes of real-world events. From politics to sports, turn your predictions into profit.
+          Event Horizon Markets is a CFTC-regulated prediction market where you can trade directly on the outcomes of global events. We transform public knowledge into actionable data, providing unparalleled insight into the future.
         </p>
         <div className="flex gap-4">
           <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">
