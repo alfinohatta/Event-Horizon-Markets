@@ -1,7 +1,7 @@
-import Image from "next/image";
 import { Card, CardContent } from "@/components/ui/card";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
 import { testimonials } from "@/lib/data";
+import { Avatar, AvatarFallback } from "../ui/avatar";
 
 export default function Testimonials() {
   return (
@@ -30,14 +30,9 @@ export default function Testimonials() {
                       <p className="italic">"{testimonial.quote}"</p>
                     </CardContent>
                     <div className="flex items-center gap-4 p-6 bg-secondary rounded-b-lg">
-                      <Image
-                        src={testimonial.image.imageUrl}
-                        alt={`Avatar of ${testimonial.name}`}
-                        width={48}
-                        height={48}
-                        className="rounded-full"
-                        data-ai-hint={testimonial.image.imageHint}
-                      />
+                      <Avatar>
+                        <AvatarFallback>{testimonial.name.charAt(0)}</AvatarFallback>
+                      </Avatar>
                       <div>
                         <p className="font-semibold">{testimonial.name}</p>
                         <p className="text-sm text-muted-foreground">{testimonial.title}</p>

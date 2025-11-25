@@ -1,11 +1,7 @@
-import Image from "next/image";
 import { Card, CardContent } from "@/components/ui/card";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
-import { Target, Eye, Globe } from "lucide-react";
+import { Target, Eye } from "lucide-react";
 
 export default function About() {
-  const aboutImage = PlaceHolderImages.find(p => p.id === 'about-us-image');
-
   return (
     <section id="about" className="w-full py-12 md:py-24 lg:py-32 bg-background">
       <div className="container grid items-center gap-6 px-4 md:px-6 lg:grid-cols-2 lg:gap-10">
@@ -43,20 +39,9 @@ export default function About() {
           </div>
         </div>
         <div className="flex items-center justify-center">
-          {aboutImage && (
-            <Card>
-              <CardContent className="p-2">
-                <Image
-                  src={aboutImage.imageUrl}
-                  alt={aboutImage.description}
-                  width={800}
-                  height={600}
-                  className="rounded-lg object-cover"
-                  data-ai-hint={aboutImage.imageHint}
-                />
-              </CardContent>
-            </Card>
-          )}
+            <div className="w-[800px] h-[600px] bg-secondary rounded-lg flex items-center justify-center">
+                <p className="text-muted-foreground">Image placeholder</p>
+            </div>
         </div>
       </div>
     </section>

@@ -1,5 +1,5 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { AreaChart, BrainCircuit, ShieldCheck, Users } from "lucide-react";
+import { AreaChart, ShieldCheck, Users, TrendingUp } from "lucide-react";
 
 const services = [
   {
@@ -8,9 +8,9 @@ const services = [
     description: "Buy and sell event contracts on a dynamic, live exchange with real-time price updates. Our platform ensures liquidity and fast execution."
   },
   {
-    icon: <BrainCircuit className="h-8 w-8 text-primary" />,
-    title: "AI Predictive Analysis",
-    description: "Gain an edge with our AI-powered tool that provides data-driven insights, confidence levels, and key factors for any event."
+    icon: <TrendingUp className="h-8 w-8 text-primary" />,
+    title: "Advanced Analysis",
+    description: "Gain an edge with our advanced tools that provides data-driven insights, charting, and sentiment analysis for any event."
   },
   {
     icon: <ShieldCheck className="h-8 w-8 text-primary" />,

@@ -9,13 +9,11 @@ import Events from '@/components/sections/events';
 import Faq from '@/components/sections/faq';
 import Careers from '@/components/sections/careers';
 import Contact from '@/components/sections/contact';
-import PredictiveAnalysisSection from '@/components/sections/predictive-analysis-section';
 
 export default function Home() {
   return (
     <>
       <Hero />
-      <PredictiveAnalysisSection />
       <About />
       <Services />
       <Collections />

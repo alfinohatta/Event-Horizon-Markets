@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { collections } from "@/lib/data";
@@ -19,14 +18,9 @@ export default function Collections() {
           {collections.map((collection) => (
             <Card key={collection.id} className="overflow-hidden flex flex-col group">
               <CardHeader className="p-0">
-                <Image
-                  src={collection.image.imageUrl}
-                  alt={collection.image.description}
-                  width={600}
-                  height={400}
-                  className="object-cover aspect-video group-hover:scale-105 transition-transform duration-300"
-                  data-ai-hint={collection.image.imageHint}
-                />
+                <div className="aspect-video w-full bg-secondary flex items-center justify-center group-hover:scale-105 transition-transform duration-300">
+                  <p className="text-muted-foreground text-sm">Image</p>
+                </div>
               </CardHeader>
               <div className="p-6 flex flex-col flex-grow">
                 <CardTitle>{collection.title}</CardTitle>

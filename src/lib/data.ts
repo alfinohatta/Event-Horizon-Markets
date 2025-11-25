@@ -1,6 +1,3 @@
-import { PlaceHolderImages } from "./placeholder-images";
-import type { ImagePlaceholder } from "./placeholder-images";
-
 export const navLinks = [
   { href: '#home', label: 'Home' },
   { href: '#about', label: 'About' },
@@ -20,25 +17,21 @@ export const collections = [
     id: "politics",
     title: "Political Races",
     description: "Trade on the outcomes of elections, policy decisions, and political appointments.",
-    image: PlaceHolderImages.find(img => img.id === 'collection-politics') as ImagePlaceholder,
   },
   {
     id: "sports",
     title: "Sporting Events",
     description: "Predict the winners of major tournaments, matches, and championships across all sports.",
-    image: PlaceHolderImages.find(img => img.id === 'collection-sports') as ImagePlaceholder,
   },
   {
     id: "economics",
     title: "Economic Indicators",
     description: "Trade on key economic data releases like inflation rates, GDP growth, and employment figures.",
-    image: PlaceHolderImages.find(img => img.id === 'collection-economics') as ImagePlaceholder,
   },
   {
     id: "weather",
     title: "Weather Patterns",
     description: "Forecast and trade on temperature, rainfall, and other climate-related events.",
-    image: PlaceHolderImages.find(img => img.id === 'collection-weather') as ImagePlaceholder,
   },
 ];
 
@@ -52,7 +45,7 @@ export const pricingTiers = [
   {
     name: 'Pro',
     price: '$29/mo',
-    features: ['Lower trading fees', 'Access to AI Predictive Analysis', 'Advanced charting', 'Priority support'],
+    features: ['Lower trading fees', 'Advanced charting', 'Priority support'],
     cta: 'Go Pro',
     popular: true,
   },
@@ -66,22 +59,19 @@ export const pricingTiers = [
 
 export const testimonials = [
   {
-    quote: "Event Horizon Markets has revolutionized how I engage with current events. The predictive analysis tool is a game-changer.",
+    quote: "Event Horizon Markets has revolutionized how I engage with current events. The tools are fantastic.",
     name: "Jane Doe",
     title: "Financial Analyst",
-    image: PlaceHolderImages.find(img => img.id === 'testimonial-1') as ImagePlaceholder,
   },
   {
     quote: "The platform is incredibly user-friendly and responsive. I can place trades seamlessly from my desktop or phone.",
     name: "John Smith",
     title: "Tech Enthusiast",
-    image: PlaceHolderImages.find(img => img.id === 'testimonial-2') as ImagePlaceholder,
   },
   {
     quote: "A fantastic way to test my predictions and earn from my insights. The range of markets is impressive.",
     name: "Alex Ray",
     title: "Professional Trader",
-    image: PlaceHolderImages.find(img => img.id === 'testimonial-3') as ImagePlaceholder,
   },
 ];
 
@@ -104,8 +94,8 @@ export const faqItems = [
       answer: "We charge a small, transparent fee on your potential profit when you close a position. There are no fees for depositing or withdrawing funds. Pro and Institutional tiers offer reduced fees."
     },
     {
-        question: "How does the Predictive Analysis Tool work?",
-        answer: "Our AI-powered tool analyzes vast datasets, including historical trends, current events, and expert opinions, to generate probabilistic forecasts. It provides you with a confidence level and key factors to help inform your trading decisions, but it is not financial advice."
+        question: "What kind of analysis tools are available?",
+        answer: "We provide a range of tools including advanced charting, historical data access, and market sentiment indicators to help inform your trading decisions. These are not financial advice."
     }
 ];
 
