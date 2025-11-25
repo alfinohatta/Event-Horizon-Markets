@@ -1,37 +1,35 @@
 export const navLinks = [
   { href: '#home', label: 'Home' },
   { href: '#about', label: 'About' },
-  { href: '#services', label: 'Services' },
-  { href: '#collections', label: 'Collections' },
+  { href: '#services', label: 'Features' },
+  { href: '#collections', label: 'Markets' },
   { href: '#pricing', label: 'Pricing' },
   { href: '#testimonials', label: 'Testimonials' },
-  { href: '#partners', label: 'Partners' },
-  { href: '#events', label: 'Events' },
+  { href: '#events', label: 'Live' },
   { href: '#faq', label: 'FAQ' },
-  { href: '#careers', label: 'Careers' },
   { href: '#contact', label: 'Contact' },
 ];
 
 export const collections = [
   {
-    id: "politics",
-    title: "Geopolitical Events",
-    description: "Trade on election outcomes, legislative changes, and international relations.",
+    id: "geopolitics",
+    title: "Geopolitics",
+    description: "Trade on election results, policy shifts, international treaties, and geopolitical stability.",
   },
   {
-    id: "finance",
-    title: "Financial Markets",
-    description: "Predict central bank policies, market index movements, and corporate earnings.",
+    id: "macroeconomics",
+    title: "Macroeconomics",
+    description: "Forecast inflation rates, GDP growth, central bank decisions, and commodity prices.",
   },
   {
-    id: "science",
-    title: "Science & Tech",
-    description: "Forecast breakthroughs in AI, space exploration, and biotechnology.",
+    id: "technology",
+    title: "Technology",
+    description: "Predict AI advancement milestones, product launches, and technological breakthroughs.",
   },
   {
-    id: "environment",
-    title: "Climate & Weather",
-    description: "Trade on contracts related to carbon emissions targets and extreme weather events.",
+    id: "science-and-nature",
+    title: "Science & Nature",
+    description: "Trade on climate targets, scientific discoveries, and significant natural events.",
   },
 ];
 
@@ -39,97 +37,103 @@ export const pricingTiers = [
   {
     name: 'Scout',
     price: 'Free',
+    priceDetails: 'plus standard fees',
     features: [
       'Access to all public markets', 
-      'Standard exchange fees', 
-      'Essential charting tools', 
-      'Community forum support'
+      'Standard exchange trading fees', 
+      'Essential charting tools & real-time data', 
+      'Community forum access',
+      'Up to 100 API calls/day (data only)'
     ],
-    cta: 'Start Trading',
+    cta: 'Start Trading for Free',
   },
   {
-    name: 'Trader',
-    price: '$49/mo',
+    name: 'Trader Pro',
+    price: '$99/mo',
+    priceDetails: 'plus reduced fees',
     features: [
-      '20% reduction on trading fees', 
-      'Full advanced charting suite', 
-      'Real-time market data API (rate-limited)', 
-      'Priority email support'
+      '50% reduction on all trading fees', 
+      'Full advanced charting suite with technical indicators', 
+      'Real-time WebSocket & REST API (2,000 calls/day)',
+      'Advanced order types (TWAP, VWAP)',
+      'Priority email & chat support',
     ],
-    cta: 'Upgrade to Trader',
+    cta: 'Start Your Pro Trial',
     popular: true,
   },
   {
     name: 'Institutional',
-    price: 'Contact Us',
+    price: 'Custom',
+    priceDetails: 'for high-volume firms',
     features: [
-      'Custom fee structures', 
-      'High-throughput, low-latency API access', 
-      'Dedicated technical account manager', 
-      'Bespoke analytics and reporting'
+      'Bespoke fee structures & volume rebates', 
+      'High-throughput, low-latency API access',
+      'Co-location and dedicated server options',
+      'Dedicated technical account manager & 24/7 support',
+      'Custom analytics, reporting, and market creation',
     ],
-    cta: 'Contact Sales',
+    cta: 'Contact Institutional Sales',
   },
 ];
 
 export const testimonials = [
   {
-    quote: "This is the sharpest way to hedge portfolio risk against real-world events. The regulatory oversight provides the confidence we need.",
-    name: "Elena Rodriguez",
-    title: "Portfolio Manager, Nova Capital",
+    quote: "The macro-economic data generated here is indispensable. It provides a real-time sentiment signal that often leads traditional indicators. The API is first-class.",
+    name: "Dr. Evelyn Reed",
+    title: "Chief Economist, Meridian Analytics",
   },
   {
-    quote: "As a data scientist, I find the historical market data invaluable. It's a clean, unique dataset for modeling human belief dynamics.",
-    name: "Ben Carter",
-    title: "Data Scientist",
+    quote: "As a systematic trader, Event Horizon's low-latency API and fee structure allow us to deploy complex hedging strategies against our equity portfolio. It's an essential tool for risk management.",
+    name: "Julian Chen",
+    title: "Quantitative Trader, Vertex Quantitative",
   },
   {
-    quote: "Forget polls. Event Horizon is my go-to for understanding the real probabilities in politics. The price is the most honest signal.",
-    name: "Aisha Khan",
-    title: "Political Strategist",
+    quote: "We integrate their odds into our election night coverage. The data is more dynamic and often more accurate than traditional polling. Our audience trusts the real-money signal.",
+    name: "Samantha Carter",
+    title: "Head of Data Journalism, Chronicle News",
   },
   {
-    quote: "The API is robust and well-documented. We were able to integrate their real-time odds into our news dashboards in less than a day.",
-    name: "Marcus Cole",
-    title: "Lead Engineer, Insight Media",
+    quote: "The regulatory clarity of a CFTC-DCM is non-negotiable for our fund. Event Horizon provides the compliance and security we need to participate in this asset class.",
+    name: "Thomas Sterling",
+    title: "COO, Stellar Asset Management",
   }
 ];
 
 
 export const faqItems = [
     {
-      question: "How is the price of a contract determined?",
-      answer: "The price of a contract, ranging from $0.01 to $0.99, is determined by market supply and demand. It represents the market's collective, real-time probability estimate of an event's outcome. A contract trading at $0.65, for example, implies a 65% chance of the event occurring."
+      question: "How does contract pricing translate to probability?",
+      answer: "The price of a contract is a direct, real-time representation of the market's estimated probability. A contract trading at $0.72 implies a 72% probability of the event occurring. This price is not set by us; it's discovered by the collective buying and selling of traders."
     },
     {
-      question: "What does CFTC regulation mean for me?",
-      answer: "As a CFTC-regulated Designated Contract Market (DCM), we operate under strict US federal oversight. This ensures fair market operation, protection of customer funds, and comprehensive trade surveillance to maintain integrity. You can trade with confidence, knowing you are on a regulated and secure platform."
+      question: "What are the benefits of CFTC regulation?",
+      answer: "Our status as a CFTC-regulated Designated Contract Market (DCM) provides critical protections. It mandates segregation of customer funds, fair and orderly market operations, robust cybersecurity standards, and continuous surveillance against manipulation, ensuring the highest level of market integrity."
     },
     {
-      question: "What is 'open interest'?",
-      answer: "Open interest represents the total number of outstanding, unsettled contracts in a market. It is a measure of the market's size and liquidity. Higher open interest indicates more capital and a greater number of participants, which typically leads to more stable and reliable prices."
+      question: "What is the contract resolution process?",
+      answer: "Each market has a specific, objective resolution source defined at its creation (e.g., a specific government data release or a reputable news agency report). Once the outcome is confirmed by this source, contracts for a 'YES' outcome settle at $1.00 and 'NO' at $0.00. Your account is then credited or debited based on your positions."
     },
     {
-      question: "Can I use an API to trade?",
-      answer: "Yes. Our Pro and Institutional plans offer API access for both market data and automated trading. Our well-documented REST and WebSocket APIs allow you to build sophisticated trading models and execute strategies at high speed."
+      question: "How do you ensure market liquidity?",
+      answer: "Liquidity is fostered through a combination of factors: partnerships with professional market-making firms who are obligated to provide two-sided quotes, a competitive fee structure that encourages high-volume trading, and the creation of markets with broad appeal to attract a diverse set of participants."
     },
     {
-        question: "What happens when a contract resolves?",
-        answer: "When the outcome of the event is determined, the contract 'resolves'. If the event occurred, the contract settles at $1.00. If it did not, it settles at $0.00. Your account is then credited or debited based on the price at which you bought or sold your positions."
+        question: "Can I propose a new market?",
+        answer: "Yes. While we curate most markets, we have a formal process for users, particularly on our professional tiers, to submit proposals for new markets. Proposals must meet specific criteria for objectivity, public interest, and verifiability to be considered for listing."
     }
 ];
 
 export const events = [
-  { name: "Will the Fed change the target federal funds rate in its next meeting?", category: "Finance", volume: "$2.1M", interest: "31.2K" },
-  { name: "Will the next UK General Election be held before the end of the year?", category: "Geopolitics", volume: "$950K", interest: "15.5K" },
-  { name: "Will SpaceX launch Starship for a crewed Mars mission by 2030?", category: "Science & Tech", volume: "$780K", interest: "28.9K" },
-  { name: "Will global average temperature anomaly exceed 1.5°C for a full calendar year?", category: "Climate", volume: "$450K", interest: "8.1K" },
-  { name: "Will a new AI model surpass GPT-4 on the MMLU benchmark this quarter?", category: "Science & Tech", volume: "$320K", interest: "11.7K" },
+  { name: "Will the US CPI (YoY) for next month be above 3.5%?", category: "Macroeconomics", price: "$0.48", marketCap: "$4.3M" },
+  { name: "Will the Conservative Party win the most seats in the next UK General Election?", category: "Geopolitics", price: "$0.22", marketCap: "$2.1M" },
+  { name: "Will OpenAI announce a model explicitly named 'GPT-5' by Dec 31, 2024?", category: "Technology", price: "$0.71", marketCap: "$1.9M" },
+  { name: "Will global CO2 concentration exceed 430 ppm by end of year?", category: "Science & Nature", price: "$0.85", marketCap: "$950K" },
+  { name: "Will the US Federal Reserve cut the Fed Funds Rate at their next meeting?", category: "Macroeconomics", price: "$0.15", marketCap: "$3.5M" },
 ];
 
 export const careers = [
-    { title: "Senior Quant Developer (HFT)", location: "Chicago, IL / Remote", department: "Engineering", description: "Design and implement high-frequency trading strategies on our low-latency matching engine. Requires deep experience in C++, Python, and market microstructure." },
-    { title: "Market Operations Analyst", location: "New York, NY", department: "Operations", description: "Monitor market health, manage contract resolution, and ensure regulatory compliance. A sharp eye for detail and a passion for market integrity are essential." },
-    { title: "Data Scientist, Market Intelligence", location: "Remote", department: "Data Science", description: "Analyze unique trading data to uncover behavioral patterns and market signals. Develop models to forecast liquidity and inform new market creation." },
-    { title: "Lead Product Manager, API & Data", location: "Remote", department: "Product", description: "Own the roadmap and strategy for our core data products and trading APIs. Engage with our most sophisticated users to build best-in-class tools." },
+    { title: "Senior Rust Engineer (Matching Engine)", location: "Remote", department: "Core Engineering", description: "Architect and optimize our core trading system for microsecond-level latency and extreme reliability. Expertise in Rust, distributed systems, and financial protocols is paramount." },
+    { title: "Compliance Officer, Market Surveillance", location: "New York / Washington D.C.", department: "Legal & Compliance", description: "Lead our real-time market surveillance program to ensure compliance with CFTC regulations. You will design algorithms to detect and deter manipulative trading patterns." },
+    { title: "Quantitative Researcher, New Markets", location: "Remote", department: "Data Science", description: "Apply statistical analysis and machine learning to identify and structure new, high-impact prediction markets. A background in econometrics or social sciences is a plus." },
+    { title: "DevOps Engineer (Kubernetes, AWS)", location: "Remote", department: "Infrastructure", description: "Automate, scale, and secure our cloud-native infrastructure. Deep experience with Kubernetes, Terraform, and AWS is required to maintain our high-availability trading environment." },
 ];
