@@ -9,7 +9,7 @@ export default function Partners() {
   ];
 
   return (
-    <section id="partners" className="w-full py-20 md:py-28 lg:py-36 bg-secondary/70">
+    <section id="partners" className="w-full py-20 md:py-28 lg:py-36 bg-cosmic-dust">
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl text-shadow-[0_2px_10px_rgba(var(--primary-rgb),0.2)]">The Ecosystem of Insight</h2>

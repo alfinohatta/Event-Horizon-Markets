@@ -2,8 +2,9 @@ import { Target, Eye, Scaling } from "lucide-react";
 
 export default function About() {
   return (
-    <section id="about" className="w-full py-20 md:py-28 lg:py-36 bg-background">
-      <div className="container grid items-center gap-12 px-4 md:px-6">
+    <section id="about" className="relative w-full py-20 md:py-28 lg:py-36 bg-vortex overflow-hidden">
+      <div className="absolute inset-0 bg-grid-white/5 [mask-image:linear-gradient(to_bottom,transparent,black_20%,black_80%,transparent)]"></div>
+      <div className="container grid items-center gap-12 px-4 md:px-6 relative z-10">
         <div className="space-y-4 text-center">
           <div className="inline-block rounded-lg bg-secondary/80 px-4 py-2 text-sm shadow-[0_4px_12px_rgba(0,0,0,0.1),_inset_0_1px_1px_rgba(255,255,255,0.15)] backdrop-blur-sm">
             Our Philosophy
