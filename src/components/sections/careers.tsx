@@ -1,7 +1,7 @@
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { careers } from "@/lib/data";
-import { MapPin, Briefcase, ArrowRight } from "lucide-react";
+import { MapPin, Briefcase, ArrowRight, TrendingUp } from "lucide-react";
 
 export default function Careers() {
   return (
@@ -9,23 +9,26 @@ export default function Careers() {
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Careers</div>
-          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">Join Our Team</h2>
+          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">Shape the Future of Information</h2>
           <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-            We're looking for passionate and talented individuals to help us build the future of information markets.
+            We're a passionate, multi-disciplinary team building the infrastructure for a more informed world. If you are driven by data, technology, and market dynamics, we want to hear from you.
           </p>
         </div>
         <div className="mx-auto grid max-w-4xl gap-6 py-12 sm:grid-cols-2">
           {careers.map((job) => (
-            <Card key={job.title}>
+            <Card key={job.title} className="hover:shadow-lg transition-shadow">
               <CardHeader>
-                <CardTitle>{job.title}</CardTitle>
+                <CardTitle className="flex items-center gap-2"><TrendingUp className="text-primary"/>{job.title}</CardTitle>
                 <CardDescription className="flex items-center gap-4 pt-2">
                     <span className="flex items-center gap-1"><Briefcase className="h-4 w-4" /> {job.department}</span>
                     <span className="flex items-center gap-1"><MapPin className="h-4 w-4" /> {job.location}</span>
                 </CardDescription>
               </CardHeader>
+              <CardContent>
+                <p className="text-muted-foreground text-sm">{job.description}</p>
+              </CardContent>
               <CardFooter>
-                <Button variant="outline">Apply Now <ArrowRight className="ml-2 h-4 w-4" /></Button>
+                <Button variant="outline">View Opening <ArrowRight className="ml-2 h-4 w-4" /></Button>
               </CardFooter>
             </Card>
           ))}

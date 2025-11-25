@@ -10,9 +10,9 @@ export default function Pricing() {
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="inline-block rounded-lg bg-background px-3 py-1 text-sm">Pricing</div>
-          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">Plans for Every Trader</h2>
+          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">Transparent Plans for Every Forecaster</h2>
           <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-            Choose the plan that fits your trading style. All plans offer access to our full range of markets.
+            From casual observers to high-frequency quantitative traders, we have a plan that fits your strategy. Start for free and upgrade as your volume grows.
           </p>
         </div>
         <div className="mx-auto grid max-w-6xl grid-cols-1 gap-6 py-12 sm:grid-cols-2 lg:grid-cols-3">
@@ -25,14 +25,14 @@ export default function Pricing() {
                 <CardTitle>{tier.name}</CardTitle>
                 <CardDescription>
                     <span className="text-4xl font-bold text-foreground">{tier.price}</span>
-                    {tier.name !== 'Basic' && tier.name !== 'Institutional' && <span className="text-muted-foreground">/month</span>}
+                    {tier.name !== 'Scout' && tier.name !== 'Institutional' && <span className="text-muted-foreground">/month</span>}
                 </CardDescription>
               </CardHeader>
               <CardContent className="flex-grow">
                 <ul className="space-y-3">
                   {tier.features.map((feature) => (
                     <li key={feature} className="flex items-center">
-                      <Check className="h-5 w-5 text-green-500 mr-2" />
+                      <Check className="h-5 w-5 text-green-500 mr-2 flex-shrink-0" />
                       <span className="text-muted-foreground">{feature}</span>
                     </li>
                   ))}

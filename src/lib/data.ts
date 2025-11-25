@@ -15,101 +15,121 @@ export const navLinks = [
 export const collections = [
   {
     id: "politics",
-    title: "Political Races",
-    description: "Trade on the outcomes of elections, policy decisions, and political appointments.",
+    title: "Geopolitical Events",
+    description: "Trade on election outcomes, legislative changes, and international relations.",
   },
   {
-    id: "sports",
-    title: "Sporting Events",
-    description: "Predict the winners of major tournaments, matches, and championships across all sports.",
+    id: "finance",
+    title: "Financial Markets",
+    description: "Predict central bank policies, market index movements, and corporate earnings.",
   },
   {
-    id: "economics",
-    title: "Economic Indicators",
-    description: "Trade on key economic data releases like inflation rates, GDP growth, and employment figures.",
+    id: "science",
+    title: "Science & Tech",
+    description: "Forecast breakthroughs in AI, space exploration, and biotechnology.",
   },
   {
-    id: "weather",
-    title: "Weather Patterns",
-    description: "Forecast and trade on temperature, rainfall, and other climate-related events.",
+    id: "environment",
+    title: "Climate & Weather",
+    description: "Trade on contracts related to carbon emissions targets and extreme weather events.",
   },
 ];
 
 export const pricingTiers = [
   {
-    name: 'Basic',
+    name: 'Scout',
     price: 'Free',
-    features: ['Access to all markets', 'Standard trading fees', 'Basic analysis tools', 'Community support'],
+    features: [
+      'Access to all public markets', 
+      'Standard exchange fees', 
+      'Essential charting tools', 
+      'Community forum support'
+    ],
     cta: 'Start Trading',
   },
   {
-    name: 'Pro',
-    price: '$29/mo',
-    features: ['Lower trading fees', 'Advanced charting', 'Priority support'],
-    cta: 'Go Pro',
+    name: 'Trader',
+    price: '$49/mo',
+    features: [
+      '20% reduction on trading fees', 
+      'Full advanced charting suite', 
+      'Real-time market data API (rate-limited)', 
+      'Priority email support'
+    ],
+    cta: 'Upgrade to Trader',
     popular: true,
   },
   {
     name: 'Institutional',
     price: 'Contact Us',
-    features: ['Lowest trading fees', 'API access', 'Dedicated account manager', 'Bespoke analytics'],
+    features: [
+      'Custom fee structures', 
+      'High-throughput, low-latency API access', 
+      'Dedicated technical account manager', 
+      'Bespoke analytics and reporting'
+    ],
     cta: 'Contact Sales',
   },
 ];
 
 export const testimonials = [
   {
-    quote: "Event Horizon Markets has revolutionized how I engage with current events. The tools are fantastic.",
-    name: "Jane Doe",
-    title: "Financial Analyst",
+    quote: "This is the sharpest way to hedge portfolio risk against real-world events. The regulatory oversight provides the confidence we need.",
+    name: "Elena Rodriguez",
+    title: "Portfolio Manager, Nova Capital",
   },
   {
-    quote: "The platform is incredibly user-friendly and responsive. I can place trades seamlessly from my desktop or phone.",
-    name: "John Smith",
-    title: "Tech Enthusiast",
+    quote: "As a data scientist, I find the historical market data invaluable. It's a clean, unique dataset for modeling human belief dynamics.",
+    name: "Ben Carter",
+    title: "Data Scientist",
   },
   {
-    quote: "A fantastic way to test my predictions and earn from my insights. The range of markets is impressive.",
-    name: "Alex Ray",
-    title: "Professional Trader",
+    quote: "Forget polls. Event Horizon is my go-to for understanding the real probabilities in politics. The price is the most honest signal.",
+    name: "Aisha Khan",
+    title: "Political Strategist",
   },
+  {
+    quote: "The API is robust and well-documented. We were able to integrate their real-time odds into our news dashboards in less than a day.",
+    name: "Marcus Cole",
+    title: "Lead Engineer, Insight Media",
+  }
 ];
 
 
 export const faqItems = [
     {
-      question: "What is an event contract?",
-      answer: "An event contract is a financial instrument that lets you trade on the outcome of a real-world event. It resolves to $1 if the event happens and $0 if it doesn't. The price of the contract reflects the market's perceived probability of the event occurring."
+      question: "How is the price of a contract determined?",
+      answer: "The price of a contract, ranging from $0.01 to $0.99, is determined by market supply and demand. It represents the market's collective, real-time probability estimate of an event's outcome. A contract trading at $0.65, for example, implies a 65% chance of the event occurring."
     },
     {
-      question: "Is Event Horizon Markets regulated?",
-      answer: "Yes, Event Horizon Markets is a Commodity Futures Trading Commission (CFTC) regulated Designated Contract Market (DCM). All trades are secured and monitored to ensure market integrity."
+      question: "What does CFTC regulation mean for me?",
+      answer: "As a CFTC-regulated Designated Contract Market (DCM), we operate under strict US federal oversight. This ensures fair market operation, protection of customer funds, and comprehensive trade surveillance to maintain integrity. You can trade with confidence, knowing you are on a regulated and secure platform."
     },
     {
-      question: "How do I start trading?",
-      answer: "Simply sign up for a free account, deposit funds, and browse our available markets. You can buy or sell contracts based on your predictions. When the event concludes, your contract will settle."
+      question: "What is 'open interest'?",
+      answer: "Open interest represents the total number of outstanding, unsettled contracts in a market. It is a measure of the market's size and liquidity. Higher open interest indicates more capital and a greater number of participants, which typically leads to more stable and reliable prices."
     },
     {
-      question: "What are the fees?",
-      answer: "We charge a small, transparent fee on your potential profit when you close a position. There are no fees for depositing or withdrawing funds. Pro and Institutional tiers offer reduced fees."
+      question: "Can I use an API to trade?",
+      answer: "Yes. Our Pro and Institutional plans offer API access for both market data and automated trading. Our well-documented REST and WebSocket APIs allow you to build sophisticated trading models and execute strategies at high speed."
     },
     {
-        question: "What kind of analysis tools are available?",
-        answer: "We provide a range of tools including advanced charting, historical data access, and market sentiment indicators to help inform your trading decisions. These are not financial advice."
+        question: "What happens when a contract resolves?",
+        answer: "When the outcome of the event is determined, the contract 'resolves'. If the event occurred, the contract settles at $1.00. If it did not, it settles at $0.00. Your account is then credited or debited based on the price at which you bought or sold your positions."
     }
 ];
 
 export const events = [
-  { name: "US Presidential Election Outcome", category: "Politics", volume: "1.2M", interest: "25.3K" },
-  { name: "Fed Interest Rate Decision", category: "Economics", volume: "850K", interest: "18.1K" },
-  { name: "Super Bowl Winner", category: "Sports", volume: "780K", interest: "35.8K" },
-  { name: "Monthly CPI Inflation Rate", category: "Economics", volume: "620K", interest: "12.5K" },
-  { name: "Rainfall in the Amazon Basin this quarter", category: "Weather", volume: "150K", interest: "3.2K" },
+  { name: "Will the Fed change the target federal funds rate in its next meeting?", category: "Finance", volume: "$2.1M", interest: "31.2K" },
+  { name: "Will the next UK General Election be held before the end of the year?", category: "Geopolitics", volume: "$950K", interest: "15.5K" },
+  { name: "Will SpaceX launch Starship for a crewed Mars mission by 2030?", category: "Science & Tech", volume: "$780K", interest: "28.9K" },
+  { name: "Will global average temperature anomaly exceed 1.5°C for a full calendar year?", category: "Climate", volume: "$450K", interest: "8.1K" },
+  { name: "Will a new AI model surpass GPT-4 on the MMLU benchmark this quarter?", category: "Science & Tech", volume: "$320K", interest: "11.7K" },
 ];
 
 export const careers = [
-    { title: "Senior Backend Engineer", location: "Remote", department: "Engineering" },
-    { title: "Product Marketing Manager", location: "New York, NY", department: "Marketing" },
-    { title: "Quantitative Analyst", location: "Chicago, IL", department: "Data Science" },
-    { title: "Compliance Officer", location: "Washington, D.C.", department: "Legal" },
+    { title: "Senior Quant Developer (HFT)", location: "Chicago, IL / Remote", department: "Engineering", description: "Design and implement high-frequency trading strategies on our low-latency matching engine. Requires deep experience in C++, Python, and market microstructure." },
+    { title: "Market Operations Analyst", location: "New York, NY", department: "Operations", description: "Monitor market health, manage contract resolution, and ensure regulatory compliance. A sharp eye for detail and a passion for market integrity are essential." },
+    { title: "Data Scientist, Market Intelligence", location: "Remote", department: "Data Science", description: "Analyze unique trading data to uncover behavioral patterns and market signals. Develop models to forecast liquidity and inform new market creation." },
+    { title: "Lead Product Manager, API & Data", location: "Remote", department: "Product", description: "Own the roadmap and strategy for our core data products and trading APIs. Engage with our most sophisticated users to build best-in-class tools." },
 ];
