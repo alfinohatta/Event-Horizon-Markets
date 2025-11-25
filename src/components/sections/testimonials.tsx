@@ -25,11 +25,11 @@ export default function Testimonials() {
             {testimonials.map((testimonial, index) => (
               <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
                 <div className="p-2 h-full">
-                  <Card className="h-full flex flex-col justify-between shadow-lg rounded-xl bg-card/80 border border-white/10 backdrop-blur-md transition-all duration-300 hover:shadow-2xl hover:-translate-y-1">
+                  <Card className="h-full flex flex-col justify-between shadow-lg rounded-xl bg-card/80 border border-white/10 backdrop-blur-md transition-all duration-300 hover:shadow-2xl hover:-translate-y-1 hover:shadow-[0_15px_40px_rgba(var(--primary-rgb),0.2),_inset_0_0_15px_rgba(255,255,255,0.05)]">
                     <CardContent className="pt-6 flex-grow">
                       <p className="italic text-base">"{testimonial.quote}"</p>
                     </CardContent>
-                    <div className="flex items-center gap-4 p-4 bg-secondary/70 rounded-b-xl mt-4">
+                    <div className="flex items-center gap-4 p-4 bg-secondary/70 rounded-b-xl mt-4 border-t border-white/10">
                       <Avatar className="shadow-md">
                         <AvatarFallback>{testimonial.name.charAt(0)}</AvatarFallback>
                       </Avatar>
@@ -43,8 +43,8 @@ export default function Testimonials() {
               </CarouselItem>
             ))}
           </CarouselContent>
-          <CarouselPrevious className="transform-gpu"/>
-          <CarouselNext className="transform-gpu"/>
+          <CarouselPrevious className="transform-gpu shadow-lg"/>
+          <CarouselNext className="transform-gpu shadow-lg"/>
         </Carousel>
       </div>
     </section>

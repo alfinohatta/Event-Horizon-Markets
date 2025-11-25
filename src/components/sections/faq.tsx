@@ -17,7 +17,7 @@ export default function Faq() {
         <div className="mx-auto max-w-3xl py-12 [perspective:1000px]">
           <Accordion type="single" collapsible className="w-full space-y-4">
             {faqItems.map((item, index) => (
-              <AccordionItem key={index} value={`item-${index}`} className="bg-background/70 rounded-xl shadow-[0_8px_30px_rgba(0,0,0,0.12)] hover:shadow-[0_12px_35px_rgba(var(--primary-rgb),0.15)] transition-all duration-300 border-b-0 border border-white/10 backdrop-blur-md transform hover:-translate-y-1 hover:rotate-x-[-2deg]">
+              <AccordionItem key={index} value={`item-${index}`} className="bg-background/70 rounded-xl shadow-[0_8px_30px_rgba(0,0,0,0.12),_inset_0_1px_0_rgba(255,255,255,0.05)] hover:shadow-[0_12px_35px_rgba(var(--primary-rgb),0.15)] transition-all duration-300 border-b-0 border border-white/10 backdrop-blur-md transform hover:-translate-y-1 hover:rotate-x-[-2deg]">
                 <AccordionTrigger className="text-left text-lg px-6 hover:no-underline">
                   {item.question}
                 </AccordionTrigger>

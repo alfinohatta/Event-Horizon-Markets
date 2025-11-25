@@ -16,7 +16,7 @@ export default function Events() {
           </p>
         </div>
         <div className="mx-auto max-w-5xl py-12">
-            <div className="rounded-2xl border border-white/10 shadow-[0_15px_50px_-10px_rgba(0,0,0,0.2)] bg-card/50 backdrop-blur-xl">
+            <div className="rounded-2xl border border-white/10 shadow-[0_15px_50px_-10px_rgba(0,0,0,0.2),_inset_0_1px_0_rgba(255,255,255,0.05)] bg-card/50 backdrop-blur-xl">
                 <Table>
                     <TableHeader>
                         <TableRow className="border-b-white/10">
@@ -32,12 +32,12 @@ export default function Events() {
                         <TableRow key={event.name} className="border-white/10 hover:bg-muted/10">
                             <TableCell className="font-medium">{event.name}</TableCell>
                             <TableCell className="hidden sm:table-cell">
-                                <Badge variant="outline" className="bg-transparent border-white/20 backdrop-blur-sm">{event.category}</Badge>
+                                <Badge variant="outline" className="bg-transparent border-white/20 backdrop-blur-sm shadow-[inset_0_0_8px_rgba(255,255,255,0.1)]">{event.category}</Badge>
                             </TableCell>
-                            <TableCell className="text-right font-mono text-lg font-semibold text-primary">{event.price}</TableCell>
+                            <TableCell className="text-right font-mono text-lg font-semibold text-primary drop-shadow-[0_0_8px_rgba(var(--primary-rgb),0.5)]">{event.price}</TableCell>
                             <TableCell className="text-right font-mono hidden md:table-cell">{event.marketCap}</TableCell>
                             <TableCell className="text-right">
-                                <Button size="sm" variant="outline" className="bg-transparent hover:bg-primary hover:text-primary-foreground transition-all duration-300 transform hover:scale-105">Trade Now <ArrowRight className="ml-2"/></Button>
+                                <Button size="sm" variant="outline" className="bg-transparent hover:bg-primary hover:text-primary-foreground transition-all duration-300 transform hover:scale-105 shadow-[inset_0_1px_0_rgba(255,255,255,0.1)]">Trade Now <ArrowRight className="ml-2"/></Button>
                             </TableCell>
                         </TableRow>
                         ))}

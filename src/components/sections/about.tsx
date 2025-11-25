@@ -16,8 +16,8 @@ export default function About() {
           </p>
         </div>
         <div className="mx-auto grid max-w-5xl gap-8 pt-12 sm:grid-cols-1 md:grid-cols-3 [perspective:1000px]">
-          <div className="flex flex-col items-center text-center gap-4 p-6 rounded-2xl bg-card/80 shadow-[0_8px_30px_rgba(0,0,0,0.12)] hover:shadow-[0_15px_40px_rgba(var(--primary-rgb),0.2)] transition-all duration-300 transform hover:-translate-y-2 hover:rotate-x-[-5deg] hover:rotate-y-[5deg] border border-white/10 backdrop-blur-md">
-            <div className="bg-primary/10 text-primary p-4 rounded-full flex-shrink-0 shadow-[inset_0_2px_4px_rgba(0,0,0,0.06)]">
+          <div className="flex flex-col items-center text-center gap-4 p-6 rounded-2xl bg-card/80 shadow-[0_8px_30px_rgba(0,0,0,0.12),_inset_0_1px_2px_rgba(255,255,255,0.1),_inset_0_-1px_2px_rgba(0,0,0,0.2)] hover:shadow-[0_15px_40px_rgba(var(--primary-rgb),0.2)] transition-all duration-300 transform hover:-translate-y-2 hover:rotate-x-[-5deg] hover:rotate-y-[5deg] border border-white/10 backdrop-blur-md">
+            <div className="bg-primary/10 text-primary p-4 rounded-full flex-shrink-0 shadow-[inset_0_2px_4px_rgba(0,0,0,0.06),0_4px_6px_rgba(0,0,0,0.1)]">
               <Target className="h-8 w-8" />
             </div>
             <h3 className="text-xl font-bold">Our Unwavering Mission</h3>
@@ -25,8 +25,8 @@ export default function About() {
               To engineer the world's most efficient, transparent, and trusted mechanism for discovering and quantifying future probabilities, making predictive insights universally accessible, profoundly useful, and a fundamental input for rational decision-making.
             </p>
           </div>
-          <div className="flex flex-col items-center text-center gap-4 p-6 rounded-2xl bg-card/80 shadow-[0_8px_30px_rgba(0,0,0,0.12)] hover:shadow-[0_15px_40px_rgba(var(--primary-rgb),0.2)] transition-all duration-300 transform hover:-translate-y-2 hover:rotate-x-[-5deg] hover:rotate-y-[0deg] border border-white/10 backdrop-blur-md">
-            <div className="bg-primary/10 text-primary p-4 rounded-full flex-shrink-0 shadow-[inset_0_2px_4px_rgba(0,0,0,0.06)]">
+          <div className="flex flex-col items-center text-center gap-4 p-6 rounded-2xl bg-card/80 shadow-[0_8px_30px_rgba(0,0,0,0.12),_inset_0_1px_2px_rgba(255,255,255,0.1),_inset_0_-1px_2px_rgba(0,0,0,0.2)] hover:shadow-[0_15px_40px_rgba(var(--primary-rgb),0.2)] transition-all duration-300 transform hover:-translate-y-2 hover:rotate-x-[-5deg] hover:rotate-y-[0deg] border border-white/10 backdrop-blur-md">
+            <div className="bg-primary/10 text-primary p-4 rounded-full flex-shrink-0 shadow-[inset_0_2px_4px_rgba(0,0,0,0.06),0_4px_6px_rgba(0,0,0,0.1)]">
               <Eye className="h-8 w-8" />
             </div>
             <h3 className="text-xl font-bold">Our Transformative Vision</h3>
@@ -34,8 +34,8 @@ export default function About() {
               To power a future where strategic decisions in global finance, public policy, and technological innovation are continuously informed by the clear, unbiased, and rigorously tested probabilities generated on our platform—a new utility for the information age.
             </p>
           </div>
-          <div className="flex flex-col items-center text-center gap-4 p-6 rounded-2xl bg-card/80 shadow-[0_8px_30px_rgba(0,0,0,0.12)] hover:shadow-[0_15px_40px_rgba(var(--primary-rgb),0.2)] transition-all duration-300 transform hover:-translate-y-2 hover:rotate-x-[-5deg] hover:rotate-y-[-5deg] border border-white/10 backdrop-blur-md">
-            <div className="bg-primary/10 text-primary p-4 rounded-full flex-shrink-0 shadow-[inset_0_2px_4px_rgba(0,0,0,0.06)]">
+          <div className="flex flex-col items-center text-center gap-4 p-6 rounded-2xl bg-card/80 shadow-[0_8px_30px_rgba(0,0,0,0.12),_inset_0_1px_2px_rgba(255,255,255,0.1),_inset_0_-1px_2px_rgba(0,0,0,0.2)] hover:shadow-[0_15px_40px_rgba(var(--primary-rgb),0.2)] transition-all duration-300 transform hover:-translate-y-2 hover:rotate-x-[-5deg] hover:rotate-y-[-5deg] border border-white/10 backdrop-blur-md">
+            <div className="bg-primary/10 text-primary p-4 rounded-full flex-shrink-0 shadow-[inset_0_2px_4px_rgba(0,0,0,0.06),0_4px_6px_rgba(0,0,0,0.1)]">
               <Scaling className="h-8 w-8" />
             </div>
             <h3 className="text-xl font-bold">Our Resilient Technology</h3>

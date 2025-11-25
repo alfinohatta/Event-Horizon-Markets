@@ -18,7 +18,7 @@ export default function Partners() {
         <div className="mx-auto grid max-w-6xl grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-8 py-16 items-center [perspective:1000px]">
           {partnerLogos.map((partner) => (
             <div key={partner.name} className="flex justify-center group">
-              <div className="w-[150px] h-[75px] bg-background/50 flex flex-col items-center justify-center rounded-xl text-center p-2 transition-all duration-300 transform group-hover:scale-110 group-hover:bg-background group-hover:shadow-[0_10px_30px_rgba(0,0,0,0.15)] border border-white/10 backdrop-blur-md group-hover:rotate-x-[-5deg] group-hover:rotate-y-[5deg]">
+              <div className="w-[150px] h-[75px] bg-background/50 flex flex-col items-center justify-center rounded-xl text-center p-2 transition-all duration-300 transform group-hover:scale-110 group-hover:bg-background group-hover:shadow-[0_10px_30px_rgba(0,0,0,0.15),_inset_0_0_15px_rgba(255,255,255,0.05)] border border-white/10 backdrop-blur-md group-hover:rotate-x-[-5deg] group-hover:rotate-y-[5deg]">
                 <span className="text-foreground font-semibold text-sm">{partner.name}</span>
                 <span className="text-muted-foreground text-xs">{partner.hint}</span>
               </div>

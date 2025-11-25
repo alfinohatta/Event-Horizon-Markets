@@ -28,10 +28,10 @@ export default function Collections() {
             const Icon = iconMap[collection.id] || Globe;
             const rotation = i % 2 === 0 ? 5 : -5;
             return (
-              <Card key={collection.id} className="overflow-hidden flex flex-col group shadow-[0_8px_30px_rgba(0,0,0,0.12)] hover:shadow-[0_15px_40px_rgba(var(--primary-rgb),0.25)] hover:-translate-y-3 transition-all duration-300 rounded-2xl bg-card/80 border border-white/10 backdrop-blur-md transform hover:rotate-y-[var(--rotate-y)] hover:rotate-x-[5deg]" style={{'--rotate-y': `${rotation}deg`} as React.CSSProperties}>
+              <Card key={collection.id} className="overflow-hidden flex flex-col group shadow-[0_8px_30px_rgba(0,0,0,0.12),_inset_0_1px_0_rgba(255,255,255,0.1)] hover:shadow-[0_15px_40px_rgba(var(--primary-rgb),0.25)] hover:-translate-y-3 transition-all duration-300 rounded-2xl bg-card/80 border border-white/10 backdrop-blur-md transform hover:rotate-y-[var(--rotate-y)] hover:rotate-x-[5deg]" style={{'--rotate-y': `${rotation}deg`} as React.CSSProperties}>
                 <CardHeader className="p-6">
                   <div className="flex items-start gap-4">
-                    <div className="p-3 bg-primary/10 rounded-lg shadow-[inset_0_2px_4px_rgba(0,0,0,0.06)]">
+                    <div className="p-3 bg-primary/10 rounded-lg shadow-[inset_0_2px_4px_rgba(0,0,0,0.06),0_4px_6px_rgba(0,0,0,0.1)]">
                       <Icon className="h-8 w-8 text-primary drop-shadow-[0_2px_4px_rgba(var(--primary-rgb),0.4)]" />
                     </div>
                     <CardTitle className="mt-1">{collection.title}</CardTitle>
@@ -40,7 +40,7 @@ export default function Collections() {
                 <div className="p-6 pt-0 flex flex-col flex-grow">
                   <CardDescription className="flex-grow">{collection.description}</CardDescription>
                   <CardFooter className="p-0 pt-6">
-                    <Button variant="outline" className="w-full group-hover:bg-primary group-hover:text-primary-foreground group-hover:shadow-[0_6px_20px_rgba(var(--primary-rgb),0.4)] transition-all duration-300 transform group-hover:scale-105">
+                    <Button variant="outline" className="w-full group-hover:bg-primary group-hover:text-primary-foreground group-hover:shadow-[0_6px_20px_rgba(var(--primary-rgb),0.4),_inset_0_1px_0_rgba(255,255,255,0.2)] transition-all duration-300 transform group-hover:scale-105">
                       Explore {collection.title} <ArrowRight className="ml-2 h-4 w-4" />
                     </Button>
                   </CardFooter>

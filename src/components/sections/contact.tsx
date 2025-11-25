@@ -47,21 +47,21 @@ export default function Contact() {
             <p className="text-muted-foreground">For specific departments, please find the appropriate contact information below. Our general response time is one business day.</p>
             <div className="space-y-6">
                 <div className="flex items-center gap-4">
-                    <div className="bg-primary/10 text-primary p-3 rounded-lg shadow-[inset_0_2px_4px_rgba(0,0,0,0.06)]"><Building className="h-6 w-6"/></div>
+                    <div className="bg-primary/10 text-primary p-3 rounded-lg shadow-[inset_0_2px_4px_rgba(0,0,0,0.06),0_4px_6px_rgba(0,0,0,0.1)]"><Building className="h-6 w-6"/></div>
                     <div>
                         <h4 className="font-semibold">Institutional Sales & Partnerships</h4>
                         <p className="text-muted-foreground">sales@eventhorizon.markets</p>
                     </div>
                 </div>
                 <div className="flex items-center gap-4">
-                    <div className="bg-primary/10 text-primary p-3 rounded-lg shadow-[inset_0_2px_4px_rgba(0,0,0,0.06)]"><MessageSquareQuote className="h-6 w-6"/></div>
+                    <div className="bg-primary/10 text-primary p-3 rounded-lg shadow-[inset_0_2px_4px_rgba(0,0,0,0.06),0_4px_6px_rgba(0,0,0,0.1)]"><MessageSquareQuote className="h-6 w-6"/></div>
                     <div>
                         <h4 className="font-semibold">Media & Press Inquiries</h4>
                         <p className="text-muted-foreground">press@eventhorizon.markets</p>
                     </div>
                 </div>
                 <div className="flex items-center gap-4">
-                    <div className="bg-primary/10 text-primary p-3 rounded-lg shadow-[inset_0_2px_4px_rgba(0,0,0,0.06)]"><Phone className="h-6 w-6"/></div>
+                    <div className="bg-primary/10 text-primary p-3 rounded-lg shadow-[inset_0_2px_4px_rgba(0,0,0,0.06),0_4px_6px_rgba(0,0,0,0.1)]"><Phone className="h-6 w-6"/></div>
                     <div>
                         <h4 className="font-semibold">Support Hotline</h4>
                         <p className="text-muted-foreground">(800) 555-0199 (Mon-Fri, 9am-5pm EST)</p>
@@ -79,7 +79,7 @@ export default function Contact() {
                     <FormItem>
                       <FormLabel>Full Name</FormLabel>
                       <FormControl>
-                        <Input placeholder="Jane Doe" {...field} className="bg-background/70 border-white/20 focus:bg-background" />
+                        <Input placeholder="Jane Doe" {...field} className="bg-background/70 border-white/20 focus:bg-background shadow-[inset_0_2px_4px_rgba(0,0,0,0.1)]" />
                       </FormControl>
                       <FormMessage />
                     </FormItem>
@@ -92,7 +92,7 @@ export default function Contact() {
                     <FormItem>
                       <FormLabel>Business Email</FormLabel>
                       <FormControl>
-                        <Input placeholder="jane.doe@example.com" {...field} className="bg-background/70 border-white/20 focus:bg-background" />
+                        <Input placeholder="jane.doe@example.com" {...field} className="bg-background/70 border-white/20 focus:bg-background shadow-[inset_0_2px_4px_rgba(0,0,0,0.1)]" />
                       </FormControl>
                       <FormMessage />
                     </FormItem>
@@ -105,13 +105,13 @@ export default function Contact() {
                     <FormItem>
                       <FormLabel>Your Message</FormLabel>
                       <FormControl>
-                        <Textarea placeholder="Please describe your inquiry in detail." {...field} rows={5} className="bg-background/70 border-white/20 focus:bg-background" />
+                        <Textarea placeholder="Please describe your inquiry in detail." {...field} rows={5} className="bg-background/70 border-white/20 focus:bg-background shadow-[inset_0_2px_4px_rgba(0,0,0,0.1)]" />
                       </FormControl>
                       <FormMessage />
                     </FormItem>
                   )}
                 />
-                <Button type="submit" className="w-full bg-accent hover:bg-accent/90 shadow-[0_6px_20px_rgba(var(--accent-rgb),0.3)] hover:shadow-[0_8px_25px_rgba(var(--accent-rgb),0.4)] transform hover:scale-105 transition-all duration-300">Submit Inquiry</Button>
+                <Button type="submit" className="w-full bg-accent hover:bg-accent/90 shadow-[0_6px_20px_rgba(var(--accent-rgb),0.3),_inset_0_1px_0_rgba(255,255,255,0.15)] hover:shadow-[0_8px_25px_rgba(var(--accent-rgb),0.4)] transform hover:scale-105 transition-all duration-300">Submit Inquiry</Button>
               </form>
             </Form>
           </div>

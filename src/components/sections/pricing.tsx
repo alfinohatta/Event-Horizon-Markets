@@ -19,9 +19,9 @@ export default function Pricing() {
         </div>
         <div className="mx-auto grid max-w-6xl grid-cols-1 gap-8 py-12 sm:grid-cols-2 lg:grid-cols-3 [perspective:1000px]">
           {pricingTiers.map((tier) => (
-            <Card key={tier.name} className={cn("flex flex-col transition-all duration-300 rounded-2xl border border-white/10 backdrop-blur-lg transform hover:-translate-y-2", tier.popular ? "shadow-2xl ring-2 ring-primary/80 bg-card/90 hover:shadow-[0_20px_50px_rgba(var(--primary-rgb),0.3)]" : "shadow-lg bg-card/60 hover:shadow-xl")}>
+            <Card key={tier.name} className={cn("flex flex-col transition-all duration-300 rounded-2xl border border-white/10 backdrop-blur-lg transform hover:-translate-y-2", tier.popular ? "shadow-2xl ring-2 ring-primary/80 bg-card/90 hover:shadow-[0_20px_50px_rgba(var(--primary-rgb),0.3),_inset_0_0_15px_rgba(var(--primary-rgb),0.2)]" : "shadow-lg bg-card/60 hover:shadow-xl")}>
                 {tier.popular && (
-                    <div className="py-2 px-4 bg-primary text-primary-foreground text-sm font-semibold text-center rounded-t-2xl flex items-center justify-center gap-2 shadow-[0_4px_15px_rgba(var(--primary-rgb),0.4)]">
+                    <div className="py-2 px-4 bg-primary text-primary-foreground text-sm font-semibold text-center rounded-t-2xl flex items-center justify-center gap-2 shadow-[0_4px_15px_rgba(var(--primary-rgb),0.4),_inset_0_1px_1px_rgba(255,255,255,0.2)]">
                       <Star className="h-4 w-4" /> Most Popular
                     </div>
                 )}
@@ -43,7 +43,7 @@ export default function Pricing() {
                 </ul>
               </CardContent>
               <CardFooter className="p-6">
-                <Button className={cn("w-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105", tier.popular ? 'bg-primary hover:bg-primary/90 shadow-[0_6px_20px_rgba(var(--primary-rgb),0.4)]' : 'bg-accent hover:bg-accent/90 shadow-[0_6px_20px_rgba(var(--accent-rgb),0.3)]' )}>
+                <Button className={cn("w-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105", tier.popular ? 'bg-primary hover:bg-primary/90 shadow-[0_6px_20px_rgba(var(--primary-rgb),0.4),_inset_0_1px_1px_rgba(255,255,255,0.2)]' : 'bg-accent hover:bg-accent/90 shadow-[0_6px_20px_rgba(var(--accent-rgb),0.3)]' )}>
                     {tier.cta}
                 </Button>
               </CardFooter>

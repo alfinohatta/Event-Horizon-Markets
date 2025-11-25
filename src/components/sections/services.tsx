@@ -39,9 +39,9 @@ export default function Services() {
         </div>
         <div className="mx-auto grid max-w-5xl items-stretch gap-8 py-12 lg:grid-cols-2 lg:gap-12 [perspective:1000px]">
           {services.map((service, index) => (
-            <Card key={index} className="shadow-[0_8px_30px_rgba(0,0,0,0.12)] hover:shadow-[0_15px_40px_rgba(var(--primary-rgb),0.2)] transition-all duration-300 border-t-4 border-primary/40 rounded-2xl bg-card/70 backdrop-blur-md transform hover:-translate-y-2 hover:rotate-x-[-2deg] hover:rotate-y-[2deg]">
+            <Card key={index} className="shadow-[0_8px_30px_rgba(0,0,0,0.12),_inset_0_1px_0_rgba(255,255,255,0.05)] hover:shadow-[0_15px_40px_rgba(var(--primary-rgb),0.2)] transition-all duration-300 border-t-4 border-primary/40 rounded-2xl bg-card/70 backdrop-blur-md transform hover:-translate-y-2 hover:rotate-x-[-2deg] hover:rotate-y-[2deg]">
               <CardHeader className="flex flex-row items-center gap-4 p-6">
-                <div className="bg-primary/10 p-4 rounded-lg shadow-[inset_0_2px_4px_rgba(0,0,0,0.06)]">{service.icon}</div>
+                <div className="bg-primary/10 p-4 rounded-lg shadow-[inset_0_2px_4px_rgba(0,0,0,0.06),0_4px_6px_rgba(0,0,0,0.1)]">{service.icon}</div>
                 <CardTitle>{service.title}</CardTitle>
               </CardHeader>
               <CardContent className="p-6 pt-0">

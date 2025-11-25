@@ -17,14 +17,14 @@ export default function Hero() {
       </div>
 
       <div className="relative z-10 container flex flex-col items-center gap-6">
-        <h1 className="text-5xl font-bold tracking-tighter md:text-7xl lg:text-8xl bg-clip-text text-transparent bg-gradient-to-b from-white to-white/70" style={{ textShadow: '0 5px 25px rgba(0, 0, 0, 0.3), 0 1px 3px rgba(0,0,0,0.5)' }}>
+        <h1 className="text-5xl font-bold tracking-tighter md:text-7xl lg:text-8xl bg-clip-text text-transparent bg-gradient-to-b from-white to-white/70" style={{ textShadow: '0 5px 25px rgba(0, 0, 0, 0.3), 0 1px 3px rgba(0,0,0,0.5), 0 0 10px rgba(var(--primary-rgb), 0.5)' }}>
           Trade the Future.
         </h1>
         <p className="max-w-3xl text-lg text-white/80 md:text-xl" style={{ textShadow: '0 2px 8px rgba(0, 0, 0, 0.5)' }}>
           Event Horizon Markets is a CFTC-regulated Designated Contract Market for trading on the outcomes of real-world events. We convert the power of collective intelligence into high-fidelity, actionable data on what comes next. This is the new alpha.
         </p>
         <div className="flex gap-4">
-          <Button asChild size="lg" className="bg-primary/90 hover:bg-primary text-primary-foreground shadow-[0_6px_20px_rgba(var(--primary-rgb),0.3)] hover:shadow-[0_8px_25px_rgba(var(--primary-rgb),0.4)] border border-white/20 transform hover:-translate-y-1 transition-all duration-300 backdrop-blur-sm">
+          <Button asChild size="lg" className="bg-primary/90 hover:bg-primary text-primary-foreground shadow-[0_6px_20px_rgba(var(--primary-rgb),0.3),_inset_0_1px_1px_rgba(255,255,255,0.2)] hover:shadow-[0_8px_25px_rgba(var(--primary-rgb),0.4)] border border-white/20 transform hover:-translate-y-1 transition-all duration-300 backdrop-blur-sm">
             <Link href="#events">
               View Live Markets <TrendingUp className="ml-2 h-5 w-5" />
             </Link>
