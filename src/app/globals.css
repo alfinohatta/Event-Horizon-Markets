@@ -76,8 +76,8 @@ body {
   .bg-vortex {
     background-color: hsl(var(--background));
     background-image: 
-      radial-gradient(ellipse at 50% 0%, hsla(262, 100%, 69%, 0.15) 0%, transparent 50%),
-      radial-gradient(ellipse at 50% 100%, hsla(326, 100%, 63%, 0.15) 0%, transparent 50%);
+      radial-gradient(ellipse at 50% 0%, hsla(var(--primary-rgb), 0.3, 0.15) 0%, transparent 50%),
+      radial-gradient(ellipse at 50% 100%, hsla(var(--accent-rgb), 0.3, 0.15) 0%, transparent 50%);
   }
   .bg-cosmic-dust {
     background-color: hsl(var(--secondary));
@@ -86,6 +86,19 @@ body {
       radial-gradient(circle at 90% 80%, hsl(var(--background)) 0%, transparent 25%),
       linear-gradient(135deg, hsl(var(--secondary)) 0%, hsl(var(--background)) 100%);
     background-blend-mode: screen, screen, normal;
+  }
+  .bg-crystal-cave {
+    background-color: hsl(var(--background));
+    background-image:
+      repeating-conic-gradient(from 45deg, hsla(var(--primary-rgb), 0.1) 0% 10%, transparent 10% 50%),
+      repeating-linear-gradient(135deg, hsla(var(--accent-rgb), 0.1) 0px, transparent 2px);
+  }
+  .bg-nebula-field {
+    background-color: hsl(var(--background));
+    background-image:
+      radial-gradient(ellipse at 20% 80%, hsla(var(--primary-rgb), 0.25), transparent 60%),
+      radial-gradient(ellipse at 80% 30%, hsla(var(--accent-rgb), 0.25), transparent 60%),
+      linear-gradient(180deg, hsl(var(--background)) 70%, hsl(var(--card)));
   }
 }
 
@@ -96,6 +109,15 @@ body {
   }
   to {
     transform: rotate(360deg);
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 40px 10px hsla(var(--primary-rgb), 0.3), 0 0 50px 20px hsla(var(--accent-rgb), 0.2);
+  }
+  50% {
+    box-shadow: 0 0 50px 15px hsla(var(--primary-rgb), 0.4), 0 0 65px 25px hsla(var(--accent-rgb), 0.3);
   }
 }
 
